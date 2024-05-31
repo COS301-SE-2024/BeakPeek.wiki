@@ -1,7 +1,7 @@
 # Introduction:
 BeakPeek aims to grow the bird watching community in South Africa by making it easier to find, identify and predict the occurrence of bird species.
 BeakPeek will allow users to see what bird species can be found in their area and provide conservationists with an analytical overview of the data to easily gauge the growth and decline of local bird species.
-#User Characteristics:
+# User Characteristics:
 ## User 1 – Birders:
 The primary user of the application, birders can use the application to view all kinds of birds in South Africa. Birders can view what birds can be seen in the area they are currently in. They can view the list of birds that they have seen and add their sighting to the database if they want to. Birders can identify birds by taking a photo of it. Birders can identify birds through specialised filters. They can also listen to what a bird sounds like.
 ## User 2 – Conservationists:
