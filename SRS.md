@@ -115,6 +115,7 @@ An Asterix(*) indicates an optional requirement.
 
  
 # UML Class Diagram:
+![image](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/1dfb62cf-b2c4-4309-901c-4c76f86077f0)
 
 # Use Cases:
 1.	View integrated map.
