@@ -3,15 +3,15 @@ BeakPeek aims to grow the bird watching community in South Africa by making it e
 BeakPeek will allow users to see what bird species can be found in their area and provide conservationists with an analytical overview of the data to easily gauge the growth and decline of local bird species.
 # User Characteristics:
 ## User 1 – Birders:
-The primary user of the application, birders can use the application to view all kinds of birds in South Africa. Birders can view what birds can be seen in the area they are currently in. They can view the list of birds that they have seen and add their sighting to the database if they want to. Birders can identify birds by taking a photo of it. Birders can identify birds through specialised filters. They can also listen to what a bird sounds like.
+The primary user of the application, birders can use the application to view all kinds of birds in South Africa and where to find them using SABAP2’s public database. Birders can view what birds can be seen in the pentad they are currently in. They can view the list of birds that they have seen and add their sighting to the database if they want to. Birders can identify birds by taking a photo of it. Birders can identify birds through specialised filters. They can also listen to what a bird sounds like.
 ## User 2 – Conservationists:
-Conservationists can use the data uploaded by users to receive an indication of what a specific bird population is doing, more sightings than expected could indicate an increase in the birds population and vise versa. Further can use this data to track a specific bird should the species be sufficiently rare.
+Conservationists can use the data uploaded by users and by SABAP2 to receive an indication of what a specific bird population is doing, more sightings than expected could indicate an increase in the birds population and vise versa. Further can use this data to track a specific bird should the species be sufficiently rare.
 ## User 3 – Admin:
 Manually confirms Conservationists authenticity and will interact with the administrative systems.
  
 # Constraints:
 1.	Only a mobile application will be developed.
-2.	Only South African bird data will be available. 
+2.	Only South African bird data through SABAP2 will be available. 
 3.	The application will only be available in English.
 4.	Application requires internet connection at least once to download bird information for offline use.
 
@@ -23,21 +23,24 @@ An Asterix(*) indicates an optional requirement.
 1.3.	Manage their profile.
 
 ## 2.	Interactive Map:
-2.1.	Display a South African map.
+2.1.	Display an Interactive South African map.
 2.2.	Show user’s current location.
-2.3.	View bird species by area.
-2.4.	View likely bird species near the user.
+2.3.	View bird species by pentad.
+2.4.	View the percentage chance that the user has of seeing a specific bird.
+2.5.	View likely bird species near the user.
+2.6.	View a heatmap of the birds locations.
 
-## 3.	Identify Birds:
-3.1.	Filter birds through the bird’s description.
-3.2.	Take a picture of a bird to identify it*.
-3.3.	Record the sound a bird makes to identify it*.
+## 3.	Identify and Find Birds:
+3.1.	Search for a specific birds location data.
+3.2.	View Pentad information of bird sightings.
+3.3.	Take a picture of a bird to identify it*.
+3.4.	Record the sound a bird makes to identify it*.
  
 ## 4.	Enrich User Knowledge: 
-4.1.	Play a bird quiz minigame.
-4.2.	View all text-based information regarding a bird.
-4.3.	See what a bird looks like.
-4.4.	Hear what a bird sounds like.
+4.1.	Play a bird quiz minigame*.
+4.2.	View all text-based information regarding a birds location.
+4.3.	See what a bird looks like*.
+4.4.	Hear what a bird sounds like*.
 
 ## 5.	Allow Users to Compete:
 5.1.	Earn experience points based on the rarity of the bird sighted to increase their level.
@@ -55,8 +58,8 @@ An Asterix(*) indicates an optional requirement.
 
 ## 7.	Manage and Process Data from Database:
 7.1.	Contribute to the user bird sighting database.
-7.2.	Ingress of data from Data Sources.
-7.3.	Processing of data from Data Sources.
+7.2.	Ingress of data from SABAP2.
+7.3.	Processing of data from SABAP2.
 7.4.	Verify user sighting.
  
 ## 8.	Administrative System and Users:
