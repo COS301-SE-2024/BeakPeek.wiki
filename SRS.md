@@ -1,6 +1,6 @@
 # **Software Requirement Specification**
 
-![image](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/ea6ee881-e842-4526-a10b-d2ffe1e34548)
+![Logo](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/331d9746-a9b0-4028-90a8-6d7b3a4146b1)
 
 # **Millennium**
 
