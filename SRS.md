@@ -118,11 +118,18 @@ An Asterix(*) indicates an optional requirement.
 ![image](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/1dfb62cf-b2c4-4309-901c-4c76f86077f0)
 
 # Use Cases:
-1.	View integrated map.
-2.	Search for a specific bird.
-3.	View Profile.
+1.	View Province birds. (Birder)
+2.	Search for a specific bird. (Birder)
+3.	User Login. (Conservationist and Birder)
 
 # Use Case Diagrams:
 
-# Architectural Diagram:
+## View Area Birds
+![image](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/b230ea89-c74b-47de-888b-3b9c1a4042ea)
+
+## Specific Bird Search for Birders
+![image](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/f80e5cbe-615c-415f-921e-4e0e9d3610d6)
+
+## User Login
+![image](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/11b8afb9-1729-443b-b2e6-a34fd1096a3b)
 
