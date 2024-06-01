@@ -1,3 +1,9 @@
+# **Software Requirement Specification**
+
+![image](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/ea6ee881-e842-4526-a10b-d2ffe1e34548)
+
+# **Millennium**
+
 # Introduction:
 BeakPeek aims to grow the bird watching community in South Africa by making it easier to find, identify and predict the occurrence of bird species.
 BeakPeek will allow users to see what bird species can be found in their area and provide conservationists with an analytical overview of the data to easily gauge the growth and decline of local bird species.
