@@ -141,5 +141,24 @@ An Asterix(*) indicates an optional requirement.
 ![image](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/f80e5cbe-615c-415f-921e-4e0e9d3610d6)
 
 ## User Login
-![image](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/11b8afb9-1729-443b-b2e6-a34fd1096a3b)
+![image](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/02c842cd-105e-4172-abe9-0e725aabedb8)
 
+# Architectural Diagram
+![image](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/bafaad74-c180-4c0d-9e5c-7a689eddb9d3)
+
+# Service Contract
+
+# Provided Software
+The client shall provide access to the Azure framework required for the software that Millennium will develop. Millennium will produce a working, user-friendly application that can show the pentad location of where South African birds can be located and what the percentage chance is of location each bird listed in that pentad. This data will be sourced from SABAP2 and its accuracy and functionality relies on the continued maintenance of SABAP2.
+
+# Technology Stack
+The mobile application will be developed using Microsoft Azure for user management and the storage of bird data. The Dot Net framework will be used to communicate with the bird information database on Azure. Flutter will be used for all front-end development and communicated directly to Azure for user authentication and authorisation.
+
+# Project Management
+For the duration of the project an agile methodology will be adopted. A weekly meeting will be held with the industry mentor and university mentor to provide progress reports and sprint reviews; this aims to ensure efficient development of the mobile application that will not only meet but surpass the clients’ requirements. Team members will meet every weekday briefly to discuss progress and any problems that may have been encountered and to implement changes to the sprint plan should any be necessary.
+
+# Security
+Azure implements form validation as developed by Microsoft. Users will not be able to access SABAP2 data directly: through the MVC model users will always be separated from the main database systems by the controller. User bird sightings are separated into their own database that will be indicated as untrustworthy and users will have the option to include it in the data they view.
+
+# Taking Laws into Consideration
+The mobile application will comply with South African regulations, specifically provision will be made to comply to laws such as the POPI Act; ensuring that user data is secured. A user agreement policy allowing BeakPeek to store their data will be made and user data will not be made publicly available unless specifically stated that it will be (for example usernames).
