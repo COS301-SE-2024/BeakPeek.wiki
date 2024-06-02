@@ -24,27 +24,29 @@ Manually confirms Conservationists authenticity and will interact with the admin
 # Functional Requirements:
 An Asterix(*) indicates an optional requirement.
 ## 1.	User Profile Creation and Management:
-1.1.	Register an account using either their email or Google account.
-1.2.	Login into their account using social sign-in (Google account) or their normal details.
+1.1.	Register an account using either their email or Google account.#
+1.2.	Login into their account using social sign-in (Google account) or their normal details.#
 1.3.	Manage their profile.
+1.4.	Manage their life-list. (all the birds they’ve seen)
 
 ## 2.	Interactive Map:
-2.1.	Display an Interactive South African map.
+2.1.	Display an Interactive South African map.#
 2.2.	Show user’s current location.
-2.3.	View bird species by pentad.
-2.4.	View the percentage chance that the user has of seeing a specific bird.
-2.5.	View likely bird species near the user.
-2.6.	View a heatmap of the birds locations.
+2.3.	View bird species by pentad.#
+2.4.	View the percentage chance that the user has of seeing a specific bird in a specific pentad.
+2.5.	View likely bird species near the user.#
+2.6.	View a heatmap of the birds’ locations.
 
 ## 3.	Identify and Find Birds:
-3.1.	Search for a specific birds location data.
-3.2.	View Pentad information of bird sightings.
+3.1.	Search for a specific birds’ location data.#
+3.2.	View Pentad information of bird sightings.#
 3.3.	Take a picture of a bird to identify it*.
 3.4.	Record the sound a bird makes to identify it*.
+3.5.	Filter birds by colour and other features*.
  
 ## 4.	Enrich User Knowledge: 
 4.1.	Play a bird quiz minigame*.
-4.2.	View all text-based information regarding a birds location.
+4.2.	View all text-based information regarding a birds’ location.#
 4.3.	See what a bird looks like*.
 4.4.	Hear what a bird sounds like*.
 
@@ -64,9 +66,10 @@ An Asterix(*) indicates an optional requirement.
 
 ## 7.	Manage and Process Data from Database:
 7.1.	Contribute to the user bird sighting database.
-7.2.	Ingress of data from SABAP2.
-7.3.	Processing of data from SABAP2.
-7.4.	Verify user sighting.
+7.2.	Rank birds by rarity*.
+7.3.	Ingress of data from SABAP2.#
+7.4.	Processing of data from SABAP2.#
+7.5.	Verify user sighting.
  
 ## 8.	Administrative System and Users:
 8.1.	Authorise a user as a conservationist.
@@ -96,7 +99,7 @@ An Asterix(*) indicates an optional requirement.
 2.1.	The system should be available 20/7 (Four-hour maintenance window is acceptable between 22:00 and 02:00).
 2.2.	Should be able to recover from crashes and failures. 
 2.3.	The system must survive upgrades and device migration. 
-2.4.	The system should be scalable past 10 000 active users per     month.*
+2.4.	The system should be scalable past 10 000 active users per month.*
 2.5.	The system must function with low bandwidth.
 
 ## 3.	Security 
@@ -107,8 +110,9 @@ An Asterix(*) indicates an optional requirement.
 
 ## 4.	Maintainability 
 4.1.	The system should be easy to debug. 
-4.2.	Be able to be updated without affecting the user experience. 
-4.3.	The system should be easy to maintain. 
+4.2.	Be able to be updated without affecting the user experience.
+4.3.	Retrieve updated SABAP2 data without affecting users. 
+4.4.	The system should be easy to maintain. 
 
 ## 5.	Usability 
 5.1.	The system should be easy to use. 
