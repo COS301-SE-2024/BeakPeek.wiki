@@ -144,7 +144,8 @@ An Asterix(*) indicates an optional requirement.
 ![image](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/02c842cd-105e-4172-abe9-0e725aabedb8)
 
 # Architectural Diagram
-![image](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/bafaad74-c180-4c0d-9e5c-7a689eddb9d3)
+![BeakPeekArchDiagramWhite drawio](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/05c9a0b5-f764-4baf-b383-1a6842af5139)
+
 
 # Service Contract
 
