@@ -210,7 +210,7 @@ c.	Guest Login
 ![image](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/f4b45b47-eba8-4000-b52c-1ff5c05d4f26)
 
 # Architectural Diagram
-![image](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/e4022674-194d-435e-a3bf-be5dc0341f2a)
+![image](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/f4cf05f9-42ae-4f28-99e4-33df1fcf0596)
 
 
 # Service Contract
