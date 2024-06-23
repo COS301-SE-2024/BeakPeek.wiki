@@ -148,14 +148,29 @@ Our security standards are achieved through the use of Microsoft Azure and Micro
 •	Most sub-systems can be used fully offline if the user has downloaded the appropriate data.  
 
 
-## 5.	Usability 
-5.1.	The system should be easy to use. 
-5.2.	The system should be easy to navigate. 
-5.3.	The system should be easy to understand. 
-5.4.	The system should be easy to learn. 
+## 5.	Maintainability   
+5.1.	The system should be easy to debug.  
+•	GitHub is used for version control.  
+•	Testing ensures bugs can be found efficiently.  
+
+5.2.	Be able to be updated without affecting the user experience.  
+•	CI/CD pipelines for automated deployment.  
+•	For large updates users will have to update their application before being able to continue using it.  
+
+5.3.	Retrieve updated SABAP2 data without affecting users.  
+•	New SABAP2 data automatically loaded the next time a user connects to the internet.  
+•	SABAP2 data ingress is updated automatically on a monthly basis.   
+
+5.4.	The system should be easy to maintain.  
+•	The system is well abstracted with a modular architecture.  
+•	Tests are automated.   
+
 
 ## 6.	Efficiency
-6.1.	The system should not drain more than 5% battery per hour.
+6.1.	The system should not drain more than 5% battery per hour.  
+•	Idle processing is optimised.  
+•	Most processing is outsourced to the server.  
+
 
  
 # UML Class Diagram:
