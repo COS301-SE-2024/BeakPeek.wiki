@@ -24,58 +24,58 @@ Manually confirms Conservationists authenticity and will interact with the admin
 # Functional Requirements:
 An Asterix(*) indicates an optional requirement.
 ## 1.	User Profile Creation and Management:
-1.1.	Register an account using either their email or Google account.#
-1.2.	Login into their account using social sign-in (Google account) or their normal details.#
+1.1.	Register an account using either their email or Google account.
+1.2.	Login into their account using social sign-in (Google account) or their normal details.
 1.3.	Manage their profile.
 1.4.	Manage their life-list. (all the birds they’ve seen)
 
 ## 2.	Interactive Map:
-2.1.	Display an Interactive South African map.#
+2.1.	Display an Interactive South African map.
 2.2.	Show user’s current location.
-2.3.	View bird species by pentad.#
+2.3.	View bird species by pentad.
 2.4.	View the percentage chance that the user has of seeing a specific bird in a specific pentad.
 2.5.	View likely bird species near the user.#
 2.6.	View a heatmap of the birds’ locations.
 
 ## 3.	Identify and Find Birds:
-3.1.	Search for a specific birds’ location data.#
-3.2.	View Pentad information of bird sightings.#
-3.3.	Take a picture of a bird to identify it*.
-3.4.	Record the sound a bird makes to identify it*.
-3.5.	Filter birds by colour and other features*.
+3.1.	Search for a specific birds’ location data.
+3.2.	View Pentad information of bird sightings.
+3.3.	Take a picture of a bird to identify it*.#
+3.4.	Record the sound a bird makes to identify it*.#
+3.5.	Filter birds by colour and other features*.#
  
 ## 4.	Enrich User Knowledge: 
-4.1.	Play a bird quiz minigame*.
-4.2.	View all text-based information regarding a birds’ location.#
-4.3.	See what a bird looks like*.
-4.4.	Hear what a bird sounds like*.
+4.1.	Play a bird quiz minigame*.#
+4.2.	View all text-based information regarding a birds’ location.
+4.3.	See what a bird looks like*.#
+4.4.	Hear what a bird sounds like*.#
 
 ## 5.	Allow Users to Compete:
-5.1.	Earn experience points based on the rarity of the bird sighted to increase their level.
-5.2.	Earn special badges based on challenges.
-5.3.	Participate in daily, weekly, and monthly challenges.
-5.4.	Report users*.
+5.1.	Earn experience points based on the rarity of the bird sighted to increase their level.#
+5.2.	Earn special badges based on challenges.#
+5.3.	Participate in daily, weekly, and monthly challenges.#
+5.4.	Report users*.#
 
 ## 6.	Specialised Data View for Conservationists:
-6.1.	View the bird sighting data analytically.
-6.2.	Make note of the existence of a nest or hatchlings.
-6.3.	View population projections.
-6.4.	Filter by birds that have a tag.
-6.5.	View unexpected sightings. (rare bird or bird in wrong area)
-6.6.	Track specific areas for species of birds.
+6.1.	View the bird sighting data analytically.#
+6.2.	Make note of the existence of a nest or hatchlings.#
+6.3.	View population projections.#
+6.4.	Filter by birds that have a tag.#
+6.5.	View unexpected sightings. (rare bird or bird in wrong area)#
+6.6.	Track specific areas for species of birds.#
 
 ## 7.	Manage and Process Data from Database:
-7.1.	Contribute to the user bird sighting database.
+7.1.	Contribute to the user bird sighting database.#
 7.2.	Rank birds by rarity*.
-7.3.	Ingress of data from SABAP2.#
-7.4.	Processing of data from SABAP2.#
-7.5.	Verify user sighting.
+7.3.	Ingress of data from SABAP2.
+7.4.	Processing of data from SABAP2.
+7.5.	Verify user sighting.#
  
 ## 8.	Administrative System and Users:
-8.1.	Authorise a user as a conservationist.
-8.2.	Authorise new admins.
-8.3.	Manage database systems.
-8.4.	Ban users*.
+8.1.	Authorise a user as a conservationist.#
+8.2.	Authorise new admins.#
+8.3.	Manage database systems.#
+8.4.	Ban users*.#
 
 # Subsystems:
 1.	User Profile Creation and Management
