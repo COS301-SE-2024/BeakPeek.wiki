@@ -102,24 +102,51 @@ An Asterix(*) indicates an optional requirement.
 •	Implements caching on client- and server-side.  
 •	Database queries are optimised from raw data, not SABAP2.  
 
-## 2.	Reliability 
-2.1.	The system should be available 20/7 (Four-hour maintenance window is acceptable between 22:00 and 02:00).
-2.2.	Should be able to recover from crashes and failures. 
-2.3.	The system must survive upgrades and device migration. 
-2.4.	The system should be scalable past 10 000 active users per month.*
-2.5.	The system must function with low bandwidth.
+## 2.	Usability 
+2.1.	The system should be easy to use.  
+•	An extensive usability test will be performed before launch aiming to ensure all best practices are met through user feedback. This test will include users form a diverse range of ages and technical expertise.  
+
+2.2.	The system should be easy to navigate.  
+•	Consistent navigation patterns are used.  
+•	Well known material metaphors are used for icons.   
+
+2.3.	The system should be easy to understand.  
+•	Help buttons are used to provide contextual help.  
+•	Clear descriptive labels for UI elements are used.  
+
+2.4.	The system should be easy to learn.  
+•	A brief tutorial is given to first time users, guiding them through the application.  
+
 
 ## 3.	Security 
-3.1.	Be able to protect user data from unauthorised access. 
-3.2.	Be able to protect user data from unauthorised modification. 
-3.3.	Be able to protect user data from unauthorised deletion. 
-3.4.	Be able to protect user data from unauthorised disclosure. 
+Our security standards are achieved through the use of Microsoft Azure and Microsoft Identity. Through them, users are automatically authorised and authenticated correctly to their respective roles. (We are using role-based access control.) Data integrity is also ensured through the use of checksums and audits logs are created to track administrator’s activity.  
 
-## 4.	Maintainability 
-4.1.	The system should be easy to debug. 
-4.2.	Be able to be updated without affecting the user experience.
-4.3.	Retrieve updated SABAP2 data without affecting users. 
-4.4.	The system should be easy to maintain. 
+3.1.	Be able to protect user data from unauthorised access.   
+3.2.	Be able to protect user data from unauthorised modification.   
+3.3.	Be able to protect user data from unauthorised deletion.  
+3.4.	Be able to protect user data from unauthorised disclosure.   
+
+
+## 4.	Reliability 
+4.1.	The system should be available 20/7 (Four-hour maintenance window is acceptable between 22:00 and 02:00).  
+•	Azure has redundant servers to ensure availability.  
+•	Major App maintenance will be done only during the allowed window.  
+
+4.2.	Should be able to recover from crashes and failures.   
+•	Automate Restore Processes.  
+•	Robust error handling and crash reports from users are sent to administrators.  
+
+4.3.	The system must survive upgrades and device migration.   
+•	Rollback implementation to previous versions.  
+•	Development for IOS and Android devices.  
+•	User data is stored online with Azure.  
+
+4.4.	The system should be scalable past 10 000 active users per month*.  
+•	Azure credits will be used to cater for the use of multiple servers.  
+
+4.5.	The system must function with low bandwidth.  
+•	Most sub-systems can be used fully offline if the user has downloaded the appropriate data.  
+
 
 ## 5.	Usability 
 5.1.	The system should be easy to use. 
