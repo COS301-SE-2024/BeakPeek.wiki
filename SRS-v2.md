@@ -89,11 +89,18 @@ An Asterix(*) indicates an optional requirement.
 
 # Non-Functional Requirements:
 ## 1.	Performance 
-1.1.	The system should be able to handle concurrent users.
-1.2.	The system should be able to handle concurrent messages and notifications. 
-1.3.	The system should be able to handle low network speeds. 
-1.4.	There should be no more than a two second response time. 
-1.5.	Notifications should be sent in real-time.
+1.1.	The system should be able to handle concurrent users.  
+•	 Managed by Microsoft Azure, implements load balancing.  
+
+1.2.	The system should be able to handle concurrent messages and notifications.  
+•	Uses asynchronous message queues to handle concurrent notifications.  
+
+1.3.	The system should be able to handle low network speeds.  
+•	Offline functionality, such as downloaded maps. Data is also compressed when sent.  
+
+1.4.	There should be no more than a two second response time.  
+•	Implements caching on client- and server-side.  
+•	Database queries are optimised from raw data, not SABAP2.  
 
 ## 2.	Reliability 
 2.1.	The system should be available 20/7 (Four-hour maintenance window is acceptable between 22:00 and 02:00).
