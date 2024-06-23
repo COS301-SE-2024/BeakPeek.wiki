@@ -175,22 +175,39 @@ Our security standards are achieved through the use of Microsoft Azure and Micro
  
 # UML Class Diagram:
 ![image](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/461dd716-9fae-435d-b6e9-9ed23a553ea5)
+(For Future Versions of the Class Diagram we plan to take a more Domain Driven approach.)   
 
 # Use Cases:
-1.	View Province birds. (Birder)
-2.	Search for a specific bird. (Birder)
-3.	User Login. (Conservationist and Birder)
+1.	Management for systems personal to each user.  
+a.	Achievements and Experience  
+b.	Profile and User Settings  
+c.	Life List  
+
+2.	Integrated Map.  
+a.	Map  
+b.	View Area Birds.  
+c.	Heat Map.  
+
+3.	User Login / Sign-up.  
+a.	User Sign Up  
+b.	User Login  
+c.	Guest Login  
+
+4.	Search for a specific bird. (Birder)  
 
 # Use Case Diagrams:
 
-## View Area Birds
-![image](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/b230ea89-c74b-47de-888b-3b9c1a4042ea)
+## Personal to User:
+![image](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/f4f872cf-0300-4f38-a594-991a4e5762d9)
 
-## Specific Bird Search for Birders
-![image](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/f80e5cbe-615c-415f-921e-4e0e9d3610d6)
+## Integrated Map:
+![image](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/0a9057c0-9d53-4e9d-a4f7-77fe7724b35c)
 
-## User Login
-![image](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/02c842cd-105e-4172-abe9-0e725aabedb8)
+## User Login / Sign-Up
+![image](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/7c939438-c2dd-4ba0-842f-39041647355b)
+
+## Specific Bird Search for Birders:
+![image](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/f4b45b47-eba8-4000-b52c-1ff5c05d4f26)
 
 # Architectural Diagram
 ![BeakPeekArchDiagramWhite drawio](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/05c9a0b5-f764-4baf-b383-1a6842af5139)
