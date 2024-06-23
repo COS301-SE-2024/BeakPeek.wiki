@@ -16,10 +16,10 @@ Conservationists can use the data uploaded by users and by SABAP2 to receive an 
 Manually confirms Conservationists authenticity and will interact with the administrative systems.
  
 # Constraints:
-1.	Only a mobile application will be developed.
-2.	Only South African bird data through SABAP2 will be available. 
-3.	The application will only be available in English.
-4.	Application requires internet connection at least once to download bird information for offline use.
+1.	Only a mobile application will be developed.\
+2.	Only South African bird data through SABAP2 will be available.\ 
+3.	The application will only be available in English.\
+4.	Application requires internet connection at least once to download bird information for offline use.\
 
 # Functional Requirements:
 An Asterix(*) indicates an optional requirement.
