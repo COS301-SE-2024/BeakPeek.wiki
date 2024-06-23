@@ -174,7 +174,7 @@ Our security standards are achieved through the use of Microsoft Azure and Micro
 
  
 # UML Class Diagram:
-![image](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/1dfb62cf-b2c4-4309-901c-4c76f86077f0)
+![image](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/461dd716-9fae-435d-b6e9-9ed23a553ea5)
 
 # Use Cases:
 1.	View Province birds. (Birder)
