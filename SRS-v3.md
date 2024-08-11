@@ -202,8 +202,6 @@ c.	Guest Login
 
 # BeakPeek Architectural Diagram
 ![image](https://github.com/user-attachments/assets/a7441a51-9ae9-4827-844a-b63b10e87954)
-
-# Architectural Diagram Continued
 ![image](https://github.com/user-attachments/assets/7d15272a-8740-49c7-889c-848bc10c7829)
 
 # Architectural Diagram Reasoning
