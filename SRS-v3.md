@@ -34,7 +34,7 @@ An Asterix(*) indicates an optional requirement.
 2.2.	Show user’s current location.  
 2.3.	View bird species by pentad.  
 2.4.	View the percentage chance that the user has of seeing a specific bird in a specific pentad.  
-2.5.	View likely bird species near the user.#  
+2.5.	View likely bird species near the user.  
 2.6.	View a heatmap of the birds’ locations.  
 
 ## 3.	Identify and Find Birds:
@@ -45,16 +45,15 @@ An Asterix(*) indicates an optional requirement.
 3.5.	Filter birds by colour and other features*.#  
  
 ## 4.	Enrich User Knowledge: 
-4.1.	Play a bird quiz minigame*.#  
+4.1.	Play a bird quiz minigame*.  
 4.2.	View all text-based information regarding a birds’ location.  
-4.3.	See what a bird looks like*.#  
+4.3.	See what a bird looks like*.  
 4.4.	Hear what a bird sounds like*.#  
 
 ## 5.	Allow Users to Compete:
-5.1.	Earn experience points based on the rarity of the bird sighted to increase their level.#  
+5.1.	Earn experience points based on the rarity of the bird sighted to increase their level.  
 5.2.	Earn special badges based on challenges.#  
-5.3.	Participate in daily, weekly, and monthly challenges.#  
-5.4.	Report users*.#  
+5.3.	Participate in daily, weekly, and monthly challenges.    
 
 ## 6.	Specialised Data View for Conservationists:
 6.1.	View the bird sighting data analytically.#  
@@ -68,14 +67,12 @@ An Asterix(*) indicates an optional requirement.
 7.1.	Contribute to the user bird sighting database.#  
 7.2.	Rank birds by rarity*.  
 7.3.	Ingress of data from SABAP2.  
-7.4.	Processing of data from SABAP2.  
-7.5.	Verify user sighting.#  
+7.4.	Processing of data from SABAP2.    
  
 ## 8.	Administrative System and Users:
 8.1.	Authorise a user as a conservationist.#  
 8.2.	Authorise new admins.#  
-8.3.	Manage database systems.#  
-8.4.	Ban users*.#  
+8.3.	Manage database systems.#    
 
 # Subsystems:
 1.	User Profile Creation and Management
@@ -117,61 +114,55 @@ An Asterix(*) indicates an optional requirement.
 2.4.	The system should be easy to learn.  
 •	A brief tutorial is given to first time users, guiding them through the application.  
 
-
-## 3.	Security 
-Our security standards are achieved through the use of Microsoft Azure and Microsoft Identity. Through them, users are automatically authorised and authenticated correctly to their respective roles. (We are using role-based access control.) Data integrity is also ensured through the use of checksums and audits logs are created to track administrator’s activity.  
-
-3.1.	Be able to protect user data from unauthorised access.   
-3.2.	Be able to protect user data from unauthorised modification.   
-3.3.	Be able to protect user data from unauthorised deletion.  
-3.4.	Be able to protect user data from unauthorised disclosure.   
-
-
-## 4.	Reliability 
-4.1.	The system should be available 20/7 (Four-hour maintenance window is acceptable between 22:00 and 02:00).  
+## 3.	Reliability 
+3.1.	The system should be available 20/7 (Four-hour maintenance window is acceptable between 22:00 and 02:00).  
 •	Azure has redundant servers to ensure availability.  
 •	Major App maintenance will be done only during the allowed window.  
 
-4.2.	Should be able to recover from crashes and failures.   
+3.2.	Should be able to recover from crashes and failures.   
 •	Automate Restore Processes.  
 •	Robust error handling and crash reports from users are sent to administrators.  
 
-4.3.	The system must survive upgrades and device migration.   
+3.3.	The system must survive upgrades and device migration.   
 •	Rollback implementation to previous versions.  
 •	Development for IOS and Android devices.  
 •	User data is stored online with Azure.  
 
-4.4.	The system should be scalable past 10 000 active users per month*.  
+3.4.	The system should be scalable past 10 000 active users per month*.  
 •	Azure credits will be used to cater for the use of multiple servers.  
 
-4.5.	The system must function with low bandwidth.  
-•	Most sub-systems can be used fully offline if the user has downloaded the appropriate data.  
+3.5.	The system must function with low bandwidth.  
+•	Most sub-systems can be used fully offline if the user has downloaded the appropriate data.
 
-
-## 5.	Maintainability   
-5.1.	The system should be easy to debug.  
+## 4.	Maintainability   
+4.1.	The system should be easy to debug.  
 •	GitHub is used for version control.  
 •	Testing ensures bugs can be found efficiently.  
 
-5.2.	Be able to be updated without affecting the user experience.  
+4.2.	Be able to be updated without affecting the user experience.  
 •	CI/CD pipelines for automated deployment.  
 •	For large updates users will have to update their application before being able to continue using it.  
 
-5.3.	Retrieve updated SABAP2 data without affecting users.  
+4.3.	Retrieve updated SABAP2 data without affecting users.  
 •	New SABAP2 data automatically loaded the next time a user connects to the internet.  
 •	SABAP2 data ingress is updated automatically on a monthly basis.   
 
-5.4.	The system should be easy to maintain.  
+4.4.	The system should be easy to maintain.  
 •	The system is well abstracted with a modular architecture.  
 •	Tests are automated.   
 
+## 5.	Security 
+Our security standards are achieved through the use of Microsoft Azure and Microsoft Identity. Through them, users are automatically authorised and authenticated correctly to their respective roles. (We are using role-based access control.) Data integrity is also ensured through the use of checksums and audits logs are created to track administrator’s activity.  
+
+5.1.	Be able to protect user data from unauthorised access.   
+5.2.	Be able to protect user data from unauthorised modification.   
+5.3.	Be able to protect user data from unauthorised deletion.  
+5.4.	Be able to protect user data from unauthorised disclosure.
 
 ## 6.	Efficiency
 6.1.	The system should not drain more than 5% battery per hour.  
 •	Idle processing is optimised.  
-•	Most processing is outsourced to the server.  
-
-
+•	Most processing is outsourced to the server.       
  
 # UML Class Diagram:
 ![image](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/461dd716-9fae-435d-b6e9-9ed23a553ea5)
@@ -209,9 +200,23 @@ c.	Guest Login
 ## Specific Bird Search for Birders:
 ![image](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/f4b45b47-eba8-4000-b52c-1ff5c05d4f26)
 
-# Architectural Diagram
-![image](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/f4cf05f9-42ae-4f28-99e4-33df1fcf0596)
+# BeakPeek Architectural Diagram
+![image](https://github.com/user-attachments/assets/a7441a51-9ae9-4827-844a-b63b10e87954)
 
+# Architectural Diagram Continued
+![image](https://github.com/user-attachments/assets/7d15272a-8740-49c7-889c-848bc10c7829)
+
+# Architectural Diagram Reasoning
+For our architectural design we chose to combine a Model View Controller (MVC) with an Event Driven Architecture (EDA) and a Domain Driven Design (DDD). Our decision was based on the following reasoning:  
+
+MVC – We considered MVVM and MVC for our offline model yet decided on MVC as we prioritise useability above testing ease, and we believe MVVM would have been overkill for our simple UI. Databinding is easier in a MVVM model, however, MVC has more existing features in the ASP.NET framework, these features have made our back-end development process far more efficient and reliable. The model component also provides an easy access point for our event queue to be created that links the MVC model with our Event Driven Architecture.  
+
+EDA – This was an easy choice as EDA lends itself perfectly to our quality requirements, it not only allows us to easily incorporate parallel processing by splitting up the event queue received from the offline model to the proper destination domain where our DDD can then efficiently process the request, but it works as a perfect separation between the online and offline models. Should an action need to be performed offline it is redirected to the MVC, but if the user has an internet connection the request is instead sent to server hosted by Azure where the actions can be completed by more powerful hardware. Events that always require an internet connection can remain in the queue until the user connects to the internet again at which point they are automatically executed. This greatly boosts the applications performance and allows for real time response from the system.
+Furthermore, the heterogeneous pathways improve our fault tolerance as should a system in our online model go down it can be attempted to be performed offline and the applications other systems will still be reachable, and it avoids continuous polling.
+The use of EDA does lead to event duplication in our DDD but we believe the pro’s greatly outweigh this.  
+
+DDD – By using a DDD we mainly aim to satisfy our maintainability and reliability quality requirements. With clear domain borders separating back-end components testing and integration of new components becomes easier. Should one domain’s system fatally error our other domains would be able to keep functioning thus increasing the reliability of the application.  
+Our industry mentor is also considering turning the application into a white-collar application. By using a DDD it allows for a more flexible application where certain domains can be easily swapped out by simply connecting to the correct event stream from the EDA with the new system. This flexibility greatly increases the applications maintainability and lends itself to more organised code.  
 
 # Service Contract
 
