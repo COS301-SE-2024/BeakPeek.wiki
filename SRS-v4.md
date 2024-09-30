@@ -211,6 +211,9 @@ The use of EDA does lead to event duplication in our DDD but we believe the pro�
 DDD – By using a DDD we mainly aim to satisfy our maintainability and reliability quality requirements. With clear domain borders separating back-end components testing and integration of new components becomes easier. Should one domain’s system fatally error our other domains would be able to keep functioning thus increasing the reliability of the application.    
 Our industry mentor is also considering turning the application into a white-collar application. By using a DDD it allows for a more flexible application where certain domains can be easily swapped out by simply connecting to the correct event stream from the EDA with the new system. This flexibility greatly increases the applications maintainability and lends itself to more organised code.  
 
+# BeakPeek Deployment Diagram
+![BeakPeekDeploymentDiagramDark](https://github.com/user-attachments/assets/729e19c7-4a4f-4076-af85-5ea711f16947)
+
 # Service Contract
 
 # Provided Software
