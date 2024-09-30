@@ -6,20 +6,22 @@
 
 # Introduction:
 BeakPeek aims to grow the bird watching community in South Africa by making it easier to find, identify and predict the occurrence of bird species.
-BeakPeek will allow users to see what bird species can be found in their area and provide conservationists with an analytical overview of the data to easily gauge the growth and decline of local bird species.
+BeakPeek allows users to see which bird species can be found in their area and provide conservationists with an estimate of the current population of bird species informing them when a population drops below 25 000 individuals.
 # User Characteristics:
 ## User 1 – Birders:
 The primary user of the application, birders can use the application to view all kinds of birds in South Africa and where to find them using SABAP2’s public database. Birders can view what birds can be seen in the pentad they are currently in. They can view the list of birds that they have seen and add their sighting to the database if they want to. Birders can identify birds by taking a photo of it. Birders can identify birds through specialised filters. They can also listen to what a bird sounds like.
 ## User 2 – Conservationists:
-Conservationists can use the data uploaded by users and by SABAP2 to receive an indication of what a specific bird population is doing, more sightings than expected could indicate an increase in the birds population and vise versa. Further can use this data to track a specific bird should the species be sufficiently rare.
+Conservationists can use the data uploaded by users and by SABAP2 to receive an indication of what a specific bird population is doing, more sightings than expected could indicate an increase in the birds’ population and vise versa.
 ## User 3 – Admin:
 Manually confirms Conservationists authenticity and will interact with the administrative systems.
  
 # Constraints:
-1.	Only a mobile application will be developed.
-2.	Only South African bird data through SABAP2 will be available. 
-3.	The application will only be available in English.
-4.	Application requires internet connection at least once to download bird information for offline use.
+1.	Only a mobile application will be developed.  
+2.	Only South African Bird data through SABAP2 will be available.   
+3.	The application will only be available in English.  
+4.	Application requires internet connection at least once to download bird information for offline use.  
+5.	Application will only be published on the Google App Store.  
+
 
 # Functional Requirements:
 An Asterix(*) indicates an optional requirement.
@@ -40,15 +42,13 @@ An Asterix(*) indicates an optional requirement.
 ## 3.	Identify and Find Birds:
 3.1.	Search for a specific birds’ location data.  
 3.2.	View Pentad information of bird sightings.  
-3.3.	Take a picture of a bird to identify it*.#  
-3.4.	Record the sound a bird makes to identify it*.#  
-3.5.	Filter birds by colour and other features*.#  
- 
-## 4.	Enrich User Knowledge: 
+3.3.	View birds near you.  
+  
+## 4.	Enrich User Knowledge:  
 4.1.	Play a bird quiz minigame*.  
 4.2.	View all text-based information regarding a birds’ location.  
 4.3.	See what a bird looks like*.  
-4.4.	Hear what a bird sounds like*.#  
+4.4.	Hear what a bird sounds like*.   
 
 ## 5.	Allow Users to Compete:
 5.1.	Earn experience points based on the rarity of the bird sighted to increase their level.  
@@ -56,23 +56,19 @@ An Asterix(*) indicates an optional requirement.
 5.3.	Participate in daily, weekly, and monthly challenges.    
 
 ## 6.	Specialised Data View for Conservationists:
-6.1.	View the bird sighting data analytically.#  
-6.2.	Make note of the existence of a nest or hatchlings.#  
-6.3.	View population projections.#  
-6.4.	Filter by birds that have a tag.#  
-6.5.	View unexpected sightings. (rare bird or bird in wrong area)#  
-6.6.	Track specific areas for species of birds.#  
+6.1.	View endangered birds population sizes.  
+6.2.	Filter birds by area.  
+6.3.	Compare populations to previous years.   
 
 ## 7.	Manage and Process Data from Database:
-7.1.	Contribute to the user bird sighting database.#  
-7.2.	Rank birds by rarity*.  
-7.3.	Ingress of data from SABAP2.  
-7.4.	Processing of data from SABAP2.    
+7.1.	Rank birds by rarity*.  
+7.2.	Ingress of data from SABAP2.  
+7.3.	Process data from SABAP2.  
+  
  
-## 8.	Administrative System and Users:
-8.1.	Authorise a user as a conservationist.#  
-8.2.	Authorise new admins.#  
-8.3.	Manage database systems.#    
+## 8.	Administrative System and Users: 
+8.1.	Authorise new admins.#  
+8.2.	Manage database systems.#    
 
 # Subsystems:
 1.	User Profile Creation and Management
