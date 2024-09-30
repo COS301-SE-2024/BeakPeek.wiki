@@ -81,51 +81,57 @@ An Asterix(*) indicates an optional requirement.
 8.	Administrative System and Users
 
 # Non-Functional Requirements:
-## 1.	Performance 
-1.1.	The system should be able to handle concurrent users.  
-•	 Managed by Microsoft Azure, implements load balancing.  
 
-1.2.	The system should be able to handle concurrent messages and notifications.  
-•	Uses asynchronous message queues to handle concurrent notifications.  
 
-1.3.	The system should be able to handle low network speeds.  
-•	Offline functionality, such as downloaded maps. Data is also compressed when sent.  
+## 1.	Usability 
+1.1.	The system should be easy to use.  
+•	An extensive usability test has been performed before launch aiming to ensure all best practices are met through user feedback. This test includes users form a diverse range of ages and technical expertise.  
 
-1.4.	There should be no more than a two second response time.  
-•	Implements caching on client- and server-side.  
-•	Database queries are optimised from raw data, not SABAP2.  
-
-## 2.	Usability 
-2.1.	The system should be easy to use.  
-•	An extensive usability test will be performed before launch aiming to ensure all best practices are met through user feedback. This test will include users form a diverse range of ages and technical expertise.  
-
-2.2.	The system should be easy to navigate.  
+1.2.	The system should be easy to navigate.  
 •	Consistent navigation patterns are used.  
 •	Well known material metaphors are used for icons.   
 
-2.3.	The system should be easy to understand.  
+1.3.	The system should be easy to understand.  
 •	Help buttons are used to provide contextual help.  
 •	Clear descriptive labels for UI elements are used.  
 
-2.4.	The system should be easy to learn.  
+1.4.	The system should be easy to learn.  
 •	A brief tutorial is given to first time users, guiding them through the application.  
+
+## 2.	Performance 
+2.1.	The system should be able to handle concurrent users.  
+•	 Managed by Microsoft Azure, implements load balancing.  
+
+2.2.	The system should be able to handle concurrent authentication.  
+•	Uses asynchronous message queues to handle concurrent authentication.  
+
+2.3.	The system should be able to handle low network speeds.  
+•	Offline functionality, such as downloaded maps. Data is also compressed when sent.  
+
+2.4.	There should be no more than a two second response time.  
+•	Implements caching on client- and server-side.  
+•	Database queries are optimised from raw data, not SABAP2.  
 
 ## 3.	Reliability 
 3.1.	The system should be available 20/7 (Four-hour maintenance window is acceptable between 22:00 and 02:00).  
 •	Azure has redundant servers to ensure availability.  
 •	Major App maintenance will be done only during the allowed window.  
+•	Almost all futures will continue to work even if the servers are down.    
 
 3.2.	Should be able to recover from crashes and failures.   
 •	Automate Restore Processes.  
+•	Separation of functionality ensuring one system failing does not affect the whole application.  
 •	Robust error handling and crash reports from users are sent to administrators.  
 
 3.3.	The system must survive upgrades and device migration.   
 •	Rollback implementation to previous versions.  
-•	Development for IOS and Android devices.  
-•	User data is stored online with Azure.  
+•	Development for Android devices.  
+•	User data is stored online with Azure.    
 
 3.4.	The system should be scalable past 10 000 active users per month*.  
 •	Azure credits will be used to cater for the use of multiple servers.  
+•	If Azure servers are shut down the app will still function but will not receive regular data updates.
+•	Azure load testing has been performed to ensure the server can sustain up to 50 active users per minute.    
 
 3.5.	The system must function with low bandwidth.  
 •	Most sub-systems can be used fully offline if the user has downloaded the appropriate data.
@@ -134,6 +140,7 @@ An Asterix(*) indicates an optional requirement.
 4.1.	The system should be easy to debug.  
 •	GitHub is used for version control.  
 •	Testing ensures bugs can be found efficiently.  
+•	Separation of concerns allows errors to be found quickly.    
 
 4.2.	Be able to be updated without affecting the user experience.  
 •	CI/CD pipelines for automated deployment.  
@@ -148,7 +155,7 @@ An Asterix(*) indicates an optional requirement.
 •	Tests are automated.   
 
 ## 5.	Security 
-Our security standards are achieved through the use of Microsoft Azure and Microsoft Identity. Through them, users are automatically authorised and authenticated correctly to their respective roles. (We are using role-based access control.) Data integrity is also ensured through the use of checksums and audits logs are created to track administrator’s activity.  
+Our security standards are achieved through the use of Microsoft Azure, Microsoft Identity and Google’s Mobile Application Security Assessment. Data integrity is ensured through the use of checksums. Audits logs are created to track administrator’s activity.    
 
 5.1.	Be able to protect user data from unauthorised access.   
 5.2.	Be able to protect user data from unauthorised modification.   
