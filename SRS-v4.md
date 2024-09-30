@@ -197,8 +197,7 @@ c.	Guest Login
 ![image](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/f4b45b47-eba8-4000-b52c-1ff5c05d4f26)
 
 # BeakPeek Architectural Diagram
-![image](https://github.com/user-attachments/assets/a7441a51-9ae9-4827-844a-b63b10e87954)
-![image](https://github.com/user-attachments/assets/7d15272a-8740-49c7-889c-848bc10c7829)
+![image](https://github.com/user-attachments/assets/cf8d8d25-3f3d-40cf-8b3c-d01441911b1c)
 
 # Architectural Diagram Reasoning
 For our architectural design we chose to combine a Model View Controller (MVC) with an Event Driven Architecture (EDA) and a Domain Driven Design (DDD). Our decision was based on the following reasoning:  
