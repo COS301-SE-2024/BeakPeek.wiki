@@ -1,8 +1,8 @@
-# **Software Requirement Specification**
+# **Millennium Software Requirement Specification**
 
 ![Logo](https://github.com/COS301-SE-2024/BeakPeek/assets/113417514/331d9746-a9b0-4028-90a8-6d7b3a4146b1)
 
-# **Millennium**
+# **BeakPeek**
 
 # Introduction:
 BeakPeek aims to grow the bird watching community in South Africa by making it easier to find, identify and predict the occurrence of bird species.
